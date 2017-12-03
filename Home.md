@@ -1,6 +1,6 @@
 Þorsteinn Ingi Karlsson
 
-Vefslóð
+Vefslóð http://46.101.124.225/lokaverk
 
 Verkefnalýsing 
 
